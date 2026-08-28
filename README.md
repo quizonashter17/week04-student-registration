@@ -204,7 +204,6 @@ The tests cover:
 
 ## 📸 Screenshots
 
-> 📌 _Screenshots are stored in the `screenshots/` folder. Add your own captured screenshots here after running the app._
 
 | Screenshot              | Description                                |
 | ----------------------- | ------------------------------------------ |
@@ -219,23 +218,6 @@ The tests cover:
 ## 📚 Documentation
 
 Additional documentation can be found in the [`documentation/`](documentation/) folder.
-
----
-
-## 🧾 Example Commit History
-
-```
-feat: create student migration
-feat: build registration form
-feat: implement validation rules
-feat: add flash messages
-feat: upload student profile picture
-feat: display registered student profile
-feat: add students list page
-test: add registration feature tests
-docs: create README
-docs: add screenshots
-```
 
 ---
 
